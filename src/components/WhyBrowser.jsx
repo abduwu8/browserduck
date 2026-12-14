@@ -96,6 +96,14 @@ const WhyBrowser = ({ onBack }) => {
         looks at what your browser already hands over to load the page. Rejecting cookies
         doesn&apos;t help because there&apos;s nothing to reject.
       </p>
+
+      <h2>TLDR</h2>
+
+      <p>
+        Your browser shares ordinary details so pages can load. Together, those details can
+        recognize this device again. <Mark>Rejecting cookies doesn&apos;t stop it</Mark>, because
+        nothing was saved.
+      </p>
     </motion.article>
   );
 };
