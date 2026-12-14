@@ -1,16 +1,33 @@
-# React + Vite
+<p align="center">
+  <img src="./public/logo.png" alt="browserduck" width="140" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="center">browserduck</h1>
 
-Currently, two official plugins are available:
+<p align="center">
+  A learning project, made while learning how fingerprints work in browsers.
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This page shows what a site can already see about a device the moment it loads. No account, no camera, no location prompt. The point is to notice how ordinary browser details add up into something that can recognize a device again, even after cookies are rejected.
 
-## React Compiler
+## How it works
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+On open, the page reads signals the browser shares so sites can render correctly. Nothing is saved on the device.
 
-## Expanding the ESLint configuration
+Those signals are shown one section at a time:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- operating system, architecture, and (when it introduces itself) Brave
+- CPU cores, memory, and graphics card name
+- screen size, sharpness, and touch
+- battery level
+- local time and timezone
+- public network lookup: provider, city, IP, and a timezone mismatch that often means a VPN
+
+Brave hides or substitutes some of these, so those lines are left out instead of shown as real. Each line can be opened to see the browser API it came from. A second page explains why browsers share this in the first place, and why “Reject All” does not stop a fingerprint.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
