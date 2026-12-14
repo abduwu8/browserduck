@@ -5,7 +5,7 @@ import WhyBrowser from "./components/WhyBrowser";
 import { detectOsCpuBattery } from "./utils/osCpuBatteryDetector";
 
 const GITHUB_URL = "https://github.com/abduwu8/browserduck";
-const SHOW_GITHUB = false;
+const SHOW_GITHUB = true;
 
 function GitHubMark() {
   if (!SHOW_GITHUB) return null;
