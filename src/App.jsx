@@ -5,8 +5,11 @@ import WhyBrowser from "./components/WhyBrowser";
 import { detectOsCpuBattery } from "./utils/osCpuBatteryDetector";
 
 const GITHUB_URL = "https://github.com/abduwu8/browserduck";
+const SHOW_GITHUB = false;
 
 function GitHubMark() {
+  if (!SHOW_GITHUB) return null;
+
   return (
     <a className="corner-github" href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub">
       <SiGithub aria-hidden="true" />
